@@ -1,4 +1,19 @@
-# CodeIgniter 4 Application Starter
+# Document Management System with Pagewise Viewer
+
+## Project Overview
+
+This is a document management system built with CodeIgniter 4 that allows users to upload, view, download, and delete documents. The system features a pagewise document viewer that supports PDF and text files, providing an intuitive interface for navigating through document pages.
+
+## Key Features
+
+- Document upload with validation
+- Pagewise document viewing for PDF and text files
+- Page navigation with previous/next buttons
+- Jump to specific page functionality
+- Keyboard navigation support (arrow keys)
+- Touch swipe support for mobile devices
+- Document download
+- Document deletion
 
 ## What is CodeIgniter?
 
@@ -47,6 +62,39 @@ FEATURE REQUESTS.
 
 This repository is a "distribution" one, built by our release preparation script.
 Problems with it can be raised on our forum, or as issues in the main repository.
+
+## Document Management System Usage
+
+### Uploading Documents
+1. Navigate to the documents page
+2. Click on "Upload New Document"
+3. Fill in the title and description
+4. Select a file to upload
+5. Click "Upload"
+
+### Viewing Documents
+1. On the documents list page, click the "View" button next to a document
+2. Use the navigation controls to move between pages:
+   - Previous/Next buttons
+   - Jump to page form
+   - Keyboard arrow keys
+   - Touch swipe gestures on mobile
+
+### Dependencies
+
+This project uses the following dependencies:
+- CodeIgniter 4 framework
+- Smalot PDF Parser for PDF document handling
+- Bootstrap 5 for UI components
+
+### Installation
+
+1. Clone this repository
+2. Run `composer install` to install dependencies
+3. Copy `env` to `.env` and configure your environment
+4. Ensure the `writable/uploads/documents` directory is writable
+5. Set up your database and run migrations
+6. Access the application through your web server
 
 ## Server Requirements
 
